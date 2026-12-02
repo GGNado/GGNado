@@ -1,7 +1,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A177FE&center=true&vCenter=true&multiline=true&width=850&height=85&lines=Hey+%F0%9F%91%8B+I'm+Luigi+Massa;Computer+Engineering+Student+%7C+Backend+%26+Embedded+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A177FE&center=true&vCenter=true&multiline=true&width=500&height=120&lines=Hey+%F0%9F%91%8B+I'm+Luigi+Massa;Computer+Engineering+Student;Backend+%26+Embedded+Systems)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/luigi-massa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -47,25 +47,64 @@ fun_fact: "I build things for fun and accidentally turn them into complex system
 
 ### 🚀 Featured Projects
 
+#### 🏆 ELIS Sport
+
+![Role](https://img.shields.io/badge/Role-Lead_Backend_Developer-A177FE?style=flat-square)
+![Project](https://img.shields.io/badge/Project-Team_Development-3B82F6?style=flat-square)
+
+A collaborative sports management platform developed for the ELIS residential community, designed to simplify the organization and participation in sporting activities.
+
+**Key features:**
+
+- Sports events and bookings
+- Rankings and leaderboards
+- Individual and team statistics
+- Event management
+- Push notifications
+
+**My contribution:**
+
+- Backend architecture and development
+- API design and implementation
+- Database design and data management
+- Business logic implementation
+- Collaboration with the development team
+
+A real-world project combining software engineering, teamwork and the development of a platform serving an actual community.
+
 #### 🤖 Robotics & Rover Project
 
-`IN DEVELOPMENT`
+![Status](https://img.shields.io/badge/Status-In_Active_Development-EAB308?style=flat-square)
+![Area](https://img.shields.io/badge/Area-Robotics_%26_Embedded_Systems-A177FE?style=flat-square)
 
-A rover project exploring the integration of embedded systems, backend services, remote communication and software architecture.
+An experimental robotics project focused on designing and developing a complete rover system, integrating hardware, embedded software and backend services.
 
-The goal is to understand and develop the entire system, from hardware interaction to application-level communication.
+**Key areas:**
+
+- Embedded systems and microcontrollers
+- Remote control and telemetry
+- Sensor data acquisition
+- Software and hardware integration
+- Distributed system architecture
+
+The goal is to explore the entire engineering process, from hardware interaction to application-level communication.
 
 **Technologies:** C · ESP32 · Spring Boot · Docker
 
-#### ⚽ FootBro
-
-A full-stack application combining mobile and web development with a self-hosted backend infrastructure.
-
-**Technologies:** Java · Spring Boot · Flutter · MySQL · Docker
-
 #### 🖥️ HomeLab Infrastructure
 
-My personal self-hosted environment for experimenting with application deployment, containerization, networking and infrastructure management.
+![Type](https://img.shields.io/badge/Type-Personal_Infrastructure-A177FE?style=flat-square)
+![Environment](https://img.shields.io/badge/Environment-Self_Hosted-22C55E?style=flat-square)
+
+My personal self-hosted infrastructure for deploying applications, experimenting with networking and managing software services.
+
+**Key areas:**
+
+- Virtualization and containerization
+- CI/CD and automated deployments
+- Reverse proxies and networking
+- Application hosting
+- Self-hosted services
 
 A playground where software meets infrastructure — and where things occasionally break.
 
@@ -89,7 +128,7 @@ A playground where software meets infrastructure — and where things occasional
 #### Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
 
 #### Application Development
 
@@ -132,7 +171,9 @@ I've been curious about technology and programming since I was a kid.
 
 Some of my older repositories are intentionally preserved as a reminder of where I started and how much I've learned along the way.
 
-My interests have gradually evolved from small personal projects to backend engineering, software architecture, infrastructure and robotics.
+Over the years, my interests have evolved from small personal projects to backend engineering, software architecture, infrastructure and robotics.
+
+I enjoy exploring new technologies, understanding their underlying principles and challenging myself with increasingly complex projects.
 
 **Not every repository is a portfolio piece. Some are simply part of the journey.**
 
